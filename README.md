@@ -65,7 +65,7 @@ npm run dev
 1. Push this folder to a GitHub repository.
 2. In Netlify choose Add new site > Import an existing project.
 3. Select the repository.
-4. Build command: `npm run build`
+4. Build command: `npm run build` (this is a Vite app, not Remix or Hydrogen)
 5. Publish directory: `dist`
 6. Add environment variables.
 7. Deploy.
